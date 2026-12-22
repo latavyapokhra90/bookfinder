@@ -1,6 +1,15 @@
-# macOS
-.DS_Store
+# Local database and secrets
+*.db
+*.db-wal
+*.db-shm
+.env
 
-# Editors
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Editors and OS
+.DS_Store
 .vscode/
 .idea/
